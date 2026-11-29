@@ -15,8 +15,8 @@
     "source": "local"
   },
   "codeql.yml": {
-    "hash": "315e109b24b15d409af4224c88e5a94956da06871f57bd80471e46f3684af899",
-    "sha": "1e6c2563a0df0ad299c132c40937eadcddee74ce",
+    "hash": "4e079348d32edf2f4d4f4ff315b42496e45c38a23453c34ccc3cbc6ef9515136",
+    "sha": "eb8fc156847863fd478c21d5cfc5715e2cc837fc",
     "source": "local"
   },
   "lint-actions-security.yml": {
