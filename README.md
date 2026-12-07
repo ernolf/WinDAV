@@ -33,7 +33,7 @@ The [wiki](https://github.com/ernolf/WinDAV/wiki) carries what WinDAV is and is 
 
 Requires the .NET SDK pinned in `global.json`.
 
-```
+```powershell
 dotnet build WinDAV.slnx
 dotnet test --solution WinDAV.slnx
 ```
